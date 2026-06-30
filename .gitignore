@@ -1,0 +1,16 @@
+# Dependencias
+node_modules/
+
+# Build
+dist/
+
+# Entorno (NUNCA subir el token)
+.env
+
+# Logs
+*.log
+
+# Archivos temporales de audio (Fase 2)
+tmp/
+*.ogg
+*.wav

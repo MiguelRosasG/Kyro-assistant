@@ -1,0 +1,35 @@
+{
+  "name": "kyro-assistant",
+  "version": "0.1.0",
+  "description": "Kyro - Asistente personal privado en Telegram con IA local (Ollama + Whisper)",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "ollama",
+    "whisper",
+    "asistente"
+  ],
+  "author": "Miguel Rosas",
+  "license": "MIT",
+  "dependencies": {
+    "@huggingface/transformers": "^4.2.0",
+    "@tuya/tuya-connector-nodejs": "^2.1.2",
+    "ciclos-suscripciones-app": "file:../Ciclos-suscripciones-app",
+    "dotenv": "^16.4.7",
+    "ffmpeg-static": "^5.3.0",
+    "telegraf": "^4.16.3",
+    "wavefile": "^11.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
